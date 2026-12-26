@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pet Pixel Stickers"
+  short_description: "Make low-poly pet stickers that keep the original gaze"
+  default_prompt: "Use $pet-pixel-stickers to turn each pet photo into a separate transparent low-poly sticker. Match the reaction to the pose, keep the gaze, and use subtle squares in the fur."
